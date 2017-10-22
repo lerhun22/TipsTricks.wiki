@@ -1,1 +1,0 @@
-![](https://flic.kr/s/aHskZUY8tw)
